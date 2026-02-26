@@ -1,9 +1,5 @@
 /*
-Avrey Johns
-2/3/2026
-Homework 3
-Due 2/3/2026
-Shapes 2.0: This program will calculate and display the area and perimeter of the user's chosen shape listed as a circle, triangle, or rectangle.
+Shapes: This program will calculate and display the area and perimeter of the user's chosen shape listed as a circle, triangle, or rectangle.
 The program contains the appropriate mathematical formulas of the chosen shape, using if/if else/else statements.
 Assumptions: User will always enter positive, non-zero values for all numerical entries.
 */
